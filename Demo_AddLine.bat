@@ -1,7 +1,7 @@
 @echo off
 SetLocal Enabledelayedexpansion
 cls
-Title AddLine Demo File - www.thebateam.org
+Title AddLine Demo File - https://batch-man.com
 Cd Files
 Echo.
 Echo ----Current Data in Demo_File.txt--------
